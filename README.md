@@ -96,7 +96,6 @@
 I enjoy working at the boundary between software and infrastructure: understanding how applications interact with the operating system, automating the environments they run in, and building systems that are reproducible, secure, and reliable.
 
 ## `$ exit`
-```bash
-echo "Thank for checking me out!."
-```
+
+Thanks for checking me out!
 
