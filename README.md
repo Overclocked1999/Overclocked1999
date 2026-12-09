@@ -81,23 +81,6 @@
 | Networking | SSH, DNS, TCP/IP, firewalls |
 | Development | GCC, Clang, .NET, Cargo |
 
-*Tooling represents my technology stack and areas of focus; individual proficiency may vary.*
-
-## `$ cat /etc/engineering-principles`
-
-```text
-01. Automate repetitive work.
-02. Prefer reproducible infrastructure over manual configuration.
-03. Apply least privilege by default.
-04. Treat logs and metrics as first-class operational tools.
-05. Design for failure, recovery, and observability.
-06. Keep systems maintainable, documented, and testable.
-07. Understand what runs beneath the abstraction.
-08. Measure performance before optimizing.
-09. Version-control infrastructure and configuration.
-10. Make reliability a design requirement, not an afterthought.
-```
-
 ## `$ ./current_focus.sh`
 
 - Advanced Linux and Unix internals
@@ -112,11 +95,8 @@
 
 I enjoy working at the boundary between software and infrastructure: understanding how applications interact with the operating system, automating the environments they run in, and building systems that are reproducible, secure, and reliable.
 
-My approach is simple: **learn the internals, automate the process, measure the result, and document the solution.**
-
 ## `$ exit`
-
 ```bash
-echo "Less manual work. More automation. Better systems."
+echo "Thank for checking me out!."
 ```
 
