@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm far 👋</h1>
+<h1 align="center"><code>root@far:~$ whoami</code></h1>
 
 <p align="center">
   <a href="https://dualstack.work.gd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Linux+%26+Unix+administration;Cloud+infrastructure+%C2%B7+DevOps;Systems+programming+in+C%2C+C%2B%2B+and+Rust;Open+to+full-time+roles+at+tech+companies" alt="Linux & Unix administration · Cloud infrastructure · DevOps · Systems programming · Open to full-time roles" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=4ADE80&center=true&vCenter=true&width=620&lines=%24+uname+-a+%E2%86%92+Linux+%26+Unix+administration;%24+cat+%2Fetc%2Fcloud+%E2%86%92+AWS+%C2%B7+Azure+%C2%B7+GCP;%24+make+%E2%86%92+C%2C+C%2B%2B+and+Rust;%24+systemctl+status+career+%E2%86%92+open+to+work" alt="$ uname -a: Linux and Unix administration. $ cat /etc/cloud: AWS, Azure, GCP. $ make: C, C++ and Rust. $ systemctl status career: open to work" />
   </a>
 </p>
 
@@ -15,17 +15,21 @@
 
 ---
 
-### About me
+### `$ cat ~/about.md`
 
 I enjoy working at the boundary between software and infrastructure: understanding how applications interact with the operating system, automating the environments they run in, and building systems that are reproducible, secure and reliable.
 
-- 🛠️ Linux and Unix administration, automation and troubleshooting
-- ☁️ Cloud infrastructure on AWS, Azure and GCP
-- 🚀 CI/CD, containers and Kubernetes
-- ⚙️ Systems programming in C, C++ and Rust
-- 💼 Open to full-time roles at tech companies
+```bash
+far@linux:~$ neofetch --short
+  role     : systems, infrastructure & DevOps engineer
+  os       : Linux / Unix / Windows
+  shell    : bash · python · ruby
+  cloud    : aws · azure · gcp
+  build    : c · c++ · rust
+  status   : open to full-time roles at tech companies
+```
 
-### Featured projects
+### `$ ls ~/projects`
 
 | Project | What it is |
 |---|---|
@@ -36,7 +40,7 @@ I enjoy working at the boundary between software and infrastructure: understandi
 
 More about each one, plus articles, on **[dualstack.work.gd](https://dualstack.work.gd)**.
 
-### Tech I work with
+### `$ ls -la /usr/local/bin`
 
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,bash,py,c,cpp,cs,rust,ruby,go,ts,react&perline=11" alt="Languages" /></a>
@@ -45,7 +49,7 @@ More about each one, plus articles, on **[dualstack.work.gd](https://dualstack.w
 </p>
 
 <details>
-<summary><b>Skills in detail</b></summary>
+<summary><code>$ cat /etc/skills</code></summary>
 
 #### Operating systems & administration
 Linux and Unix administration · processes, signals and scheduling · users, permissions and ACLs · filesystems and storage · systemd, logging and troubleshooting · networking, DNS, routing, firewalls, SSH and packet analysis · performance profiling · backup and recovery
@@ -70,16 +74,16 @@ CI/CD pipeline design and automated testing · Docker, images and registries · 
 | Bash | Shell scripting, Linux administration, automation |
 | Ruby | Scripting, automation, developer tooling |
 
-#### Currently focusing on
+#### `$ ./current_focus.sh`
 Advanced Linux and Unix internals · infrastructure automation · cloud-native and distributed systems · secure CI/CD · systems programming and concurrency · reliability engineering and performance tuning
 
 </details>
 
-### Contributions
+### `$ git log --graph`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Overclocked1999/Overclocked1999/output/github-snake-dark.svg" />
   <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Overclocked1999/Overclocked1999/output/github-snake.svg" />
 </picture>
 
-<p align="center"><sub>Thanks for stopping by!</sub></p>
+<p align="center"><sub><code>$ exit</code> · thanks for stopping by</sub></p>
