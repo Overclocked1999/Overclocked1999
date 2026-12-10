@@ -1,60 +1,65 @@
-# `root@far:~# whoami`
+<h1 align="center">Hi, I'm far 👋</h1>
 
-### Linux & Unix Administration · Cloud Infrastructure · DevOps · Systems Programming
+<p align="center">
+  <a href="https://dualstack.work.gd">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Linux+%26+Unix+administration;Cloud+infrastructure+%C2%B7+DevOps;Systems+programming+in+C%2C+C%2B%2B+and+Rust;Open+to+full-time+roles+at+tech+companies" alt="Linux & Unix administration · Cloud infrastructure · DevOps · Systems programming · Open to full-time roles" />
+  </a>
+</p>
 
-**Building, automating, securing, and scaling systems — from the Linux kernel to the cloud.**
+<p align="center">
+  <a href="https://dualstack.work.gd"><img src="https://img.shields.io/badge/website-dualstack.work.gd-0b0e12?style=flat-square&logo=googlechrome&logoColor=4ade80" alt="Website" /></a>
+  <a href="mailto:overclocked1999@gmail.com"><img src="https://img.shields.io/badge/email-overclocked1999%40gmail.com-0b0e12?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://discord.gg/H57wPhjNM"><img src="https://img.shields.io/badge/discord-the__farlandsman-0b0e12?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/status-open%20to%20work-4ade80?style=flat-square" alt="Open to work" />
+</p>
 
-```bash
-┌──────────────────────────────────────────────────────────┐
-│  USER      : far                                          │
-│  DOMAIN    : Systems Engineering & Infrastructure         │
-│  OS        : Linux / Unix / Windows                       │
-│  SHELL     : Bash / Python / Ruby                         │
-│  FOCUS     : Automation · Reliability · Performance       │
-│  MINDSET   : Understand the system. Automate the work.    │
-└──────────────────────────────────────────────────────────┘
-```
+---
 
-## `$ cat /etc/skills`
+### About me
 
-### Operating Systems & System Administration
-- Linux and Unix system administration
-- Process management, signals, scheduling, and resource monitoring
-- Users, groups, permissions, ACLs, and privilege management
-- Filesystems, storage management, partitioning, and mounting
-- Systemd, services, logging, and troubleshooting
-- Networking, DNS, routing, firewalls, SSH, and packet analysis
-- Performance profiling, system diagnostics, and resource optimization
-- Shell environments, environment variables, and system configuration
-- Backup strategies, recovery procedures, and infrastructure maintenance
+I enjoy working at the boundary between software and infrastructure: understanding how applications interact with the operating system, automating the environments they run in, and building systems that are reproducible, secure and reliable.
 
-### Automation & Scripting
-- **Python** — infrastructure automation, tooling, APIs, and system utilities
-- **Bash** — shell automation, administrative workflows, and task orchestration
-- **Ruby** — scripting, automation, and developer tooling
-- CLI development, subprocess management, file processing, and log analysis
-- Idempotent automation, error handling, and structured logging
-- Scheduled jobs, health checks, and automated maintenance
+- 🛠️ Linux and Unix administration, automation and troubleshooting
+- ☁️ Cloud infrastructure on AWS, Azure and GCP
+- 🚀 CI/CD, containers and Kubernetes
+- ⚙️ Systems programming in C, C++ and Rust
+- 💼 Open to full-time roles at tech companies
 
-### Cloud & Infrastructure
-- **AWS** — compute, networking, identity, storage, and cloud infrastructure
-- **Microsoft Azure** — cloud resources, identity, networking, and deployment
-- **Google Cloud Platform** — compute, storage, networking, and cloud services
-- Infrastructure provisioning, configuration management, and cloud automation
-- IAM, least-privilege access, secrets management, and security hardening
-- Monitoring, availability, scalability, and cost-aware infrastructure design
+### Featured projects
 
-### DevOps, CI/CD & Orchestration
-- Git-based development and collaborative workflows
-- CI/CD pipeline architecture, automated testing, and deployment workflows
-- Build automation, artifact management, and release strategies
-- Docker, container images, registries, and multi-container environments
-- Kubernetes, workload orchestration, services, and deployments
-- Infrastructure as Code and configuration management
-- Deployment strategies, rollback procedures, and environment isolation
-- Observability, metrics, centralized logging, and incident troubleshooting
+| Project | What it is |
+|---|---|
+| **[HOLY OMEGA](https://dualstack.work.gd/OMEGA/)** | Native C++ defensive security console for Windows: vulnerability and secret scanning, network monitoring, endpoint agents. |
+| **[dualstack-mcp](https://github.com/Overclocked1999/dualstack-mcp)** | Network and web security diagnostics for AI assistants and CI. On [npm](https://www.npmjs.com/package/dualstack-mcp), the MCP Registry and the [GitHub Marketplace](https://github.com/marketplace/actions/dualstack-mcp-site-audit). |
+| **[dualstack-probe](https://github.com/Overclocked1999/dualstack-probe)** | ESP32 firmware that monitors IPv4/IPv6 reachability from inside your own network, with Prometheus metrics. |
+| **[KoreAI](https://github.com/Overclocked1999/KoreAI)** | Streaming AI chat workspace built with Next.js. [Live demo](https://kore-ai-lake.vercel.app/). |
 
-### Programming & Systems Development
+More about each one, plus articles, on **[dualstack.work.gd](https://dualstack.work.gd)**.
+
+### Tech I work with
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,bash,py,c,cpp,cs,rust,ruby,go,ts,react&perline=11" alt="Languages" /></a>
+  <br />
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,terraform,ansible,prometheus,grafana,git,githubactions,gitlab&perline=12" alt="Infrastructure and tools" /></a>
+</p>
+
+<details>
+<summary><b>Skills in detail</b></summary>
+
+#### Operating systems & administration
+Linux and Unix administration · processes, signals and scheduling · users, permissions and ACLs · filesystems and storage · systemd, logging and troubleshooting · networking, DNS, routing, firewalls, SSH and packet analysis · performance profiling · backup and recovery
+
+#### Automation & scripting
+**Python** for infrastructure automation, tooling and APIs · **Bash** for shell automation and admin workflows · **Ruby** for scripting and developer tooling · idempotent automation, structured logging, health checks and scheduled jobs
+
+#### Cloud & infrastructure
+**AWS**, **Azure** and **Google Cloud**: compute, networking, identity and storage · infrastructure provisioning and configuration management · IAM, least privilege, secrets management and hardening · monitoring, availability and cost-aware design
+
+#### DevOps, CI/CD & orchestration
+CI/CD pipeline design and automated testing · Docker, images and registries · Kubernetes workloads, services and deployments · Terraform and Ansible · deployment and rollback strategies · observability with Prometheus and Grafana
+
+#### Programming
 | Language | Focus |
 |---|---|
 | Python | Automation, tooling, APIs, backend development |
@@ -65,37 +70,16 @@
 | Bash | Shell scripting, Linux administration, automation |
 | Ruby | Scripting, automation, developer tooling |
 
-## `$ ls -la /tools`
+#### Currently focusing on
+Advanced Linux and Unix internals · infrastructure automation · cloud-native and distributed systems · secure CI/CD · systems programming and concurrency · reliability engineering and performance tuning
 
-| Category | Technologies |
-|---|---|
-| Version control | Git, GitHub, GitLab |
-| Operating systems | Linux, Unix, Windows |
-| Scripting | Bash, Python, Ruby |
-| Cloud | AWS, Azure, GCP |
-| Containers | Docker |
-| Orchestration | Kubernetes |
-| CI/CD | GitHub Actions, GitLab CI/CD |
-| Infrastructure as Code | Terraform, Ansible |
-| Monitoring | Prometheus, Grafana |
-| Networking | SSH, DNS, TCP/IP, firewalls |
-| Development | GCC, Clang, .NET, Cargo |
+</details>
 
-## `$ ./current_focus.sh`
+### Contributions
 
-- Advanced Linux and Unix internals
-- Infrastructure automation and configuration management
-- Cloud-native architecture and distributed systems
-- Containerized applications and orchestration
-- Secure CI/CD pipelines and deployment automation
-- Systems programming, memory management, and concurrency
-- Reliability engineering, observability, and performance tuning
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Overclocked1999/Overclocked1999/output/github-snake-dark.svg" />
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Overclocked1999/Overclocked1999/output/github-snake.svg" />
+</picture>
 
-## `$ git status`
-
-I enjoy working at the boundary between software and infrastructure: understanding how applications interact with the operating system, automating the environments they run in, and building systems that are reproducible, secure, and reliable.
-
-## `$ exit`
-
-Thanks for checking me out!
-
+<p align="center"><sub>Thanks for stopping by!</sub></p>
